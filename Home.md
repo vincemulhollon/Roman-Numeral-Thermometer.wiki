@@ -16,7 +16,7 @@ OutdoorTemperature class "process"
 
 Database class "long term storage"
 * Stores OutdoorTemperature object in Azure cloud SQL database.
-* Was unhappily surprised to discover Azure SQL database minimum cost is about five hundred dollars per month; cheap per hour for testing, need alternative for a longer term experiment.
+* Was unhappily surprised to discover Azure SQL database minimum cost is about five hundred dollars per month; cheap per hour for testing, however need an alternative for a longer term experiment.
 * This is in progress see github branch "5-database"
 
 Tentative web class "output"
